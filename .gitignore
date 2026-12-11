@@ -32,3 +32,8 @@ test-results/
 *.sqlite3-shm
 *.sqlite3-journal
 !*.traineddata.gz
+
+# simulation products
+sim/*.vcd
+sim/*.vvp
+sim/*.log
